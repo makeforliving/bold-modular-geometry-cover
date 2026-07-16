@@ -1,0 +1,6 @@
+interface:
+  display_name: "大胆模块化几何封面"
+  short_description: "生成横版16:9纯抽象几何封面生图提示词，适合工具和插件封面。"
+  default_prompt: "使用 $bold-modular-geometry-cover 为一个工具封面生成横版 16:9 抽象几何生图提示词。"
+policy:
+  allow_implicit_invocation: true
